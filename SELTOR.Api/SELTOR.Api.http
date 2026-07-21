@@ -1,0 +1,6 @@
+@SELTOR.Api_HostAddress = http://localhost:5042
+
+GET {{SELTOR.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
